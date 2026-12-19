@@ -6,7 +6,7 @@
 <div align="center">
 <div align="center">
 
-### 🛡️ CYBER SECURITY RESEARCHER • CERTIFIED SOC ANALYST 
+### 🛡️ CYBER SECURITY ANALYST 
 
 </div>
 <p align="center">
