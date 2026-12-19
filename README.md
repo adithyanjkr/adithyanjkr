@@ -29,7 +29,7 @@
 | 🔴 OFFENSIVE | 🔵 DEFENSIVE |
 | :--- | :--- |
 | **VAPT & Web App Testing** | **SOC Operations & Log Analysis** |
-| **Threat Intelligence Analysis** | **SIEM** |
+| **Threat Intelligence Analysis** | **SIEM Monitoring** |
 | **AI-Driven Vulnerability Discovery** | **Incident Detection & Response** |
 
 </div>
