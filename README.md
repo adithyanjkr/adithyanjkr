@@ -6,7 +6,7 @@
 <div align="center">
 <div align="center">
 
-### 🛡️ CYBER SECURITY ANALYST 
+### 🛡️ SOC ANALYST APPRENTICE
 
 </div>
 <p align="center">
