@@ -19,7 +19,7 @@
 
 ---
 
-🤖 **`SYSTEM OVERVIEW`** An offensive-minded and defensive-ready Cybersecurity professional specializing in VAPT, Cloud Infrastructure Defense, and active Bug Hunting. Dual-hatted in uncovering critical infrastructure flaws while mastering SOC Operations, Log Analysis, and Incident Response.
+🤖 **`SYSTEM OVERVIEW`** Currently a SOC Analyst Apprentice at Manappuram Comptech and Consultants Ltd, I am a cybersecurity professional with a strong defensive focus. My expertise includes SOC Monitoring, Log Analysis, Incident Response, and Vulnerability Assessment, backed by a solid offensive background in VAPT and Bug Hunting.
 
 `[ Find the gaps ──> Defend the infrastructure ]`
 
