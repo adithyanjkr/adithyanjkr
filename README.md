@@ -111,11 +111,11 @@
   <!-- Achievement 1 -->
   <div style="margin-bottom: 25px; text-align: left;">
     <p style="margin: 0; font-size: 1.1em; font-weight: bold; text-align: left;">
-      🥇 <code>01/ Government Infrastructure Security Disclosures</code>
+      🥇 <code>01/ 40+ Vulnerabilities Reported</code>
     </p>
     <ul style="margin: 0; padding: 0; list-style-position: inside; list-style-type: square; text-align: left;">
       <li style="margin-bottom: 4px; text-align: left;">
-        Independently identified and responsibly disclosed security vulnerabilities in <b>Kerala Government web infrastructure</b> through <b>CERT-In</b>, receiving official case IDs for reported findings.
+        Independently identified and responsibly disclosed <b>40+ vulnerabilities</b> (low to critical severity) across bug bounty platforms and direct email disclosures, including gov websites. 
       </li>
     </ul>
   </div>
